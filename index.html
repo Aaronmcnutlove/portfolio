@@ -1,9 +1,11 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Aaron McNulty | Software Engineering Student</title>
+  <title>Aaron McNulty | Software Engineering Portfolio</title>
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Aaron McNulty's software engineering portfolio featuring software development, testing, formal verification, and embedded systems projects.">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,7 +13,7 @@
     <div class="container header-content">
       <div>
         <h1 class="name">Aaron McNulty</h1>
-        <p class="tagline">Software Engineering Student · C/C++ · Java · Python · Debugging & Refactoring</p>
+        <p class="tagline">Software Engineering Student · C/C++ · Python · Software Development & Verification</p>
       </div>
       <nav class="nav-links">
         <a href="#about">About</a>
@@ -26,10 +28,22 @@
     <section id="about" class="card">
       <h2>About</h2>
       <p>
-        Software engineering student with hands-on experience building and debugging C/C++ and C# applications,
-        including desktop software and systems-level projects. Comfortable working in large, unfamiliar codebases
-        and improving reliability through clear debugging, refactoring, and documentation. Interested in engineering
-        and scientific software, long-lived systems, and applications that support real-world infrastructure.
+        I am a software engineering student at Penn State University with an expected graduation
+        date of May 2027 and an associate degree in Computer Science. My technical experience
+        includes software development in C, C++, Python, Java, and C#, with projects involving
+        desktop applications, embedded systems, software testing, and formal verification.
+      </p>
+      <p>
+        I enjoy understanding how software works, investigating complex problems, and developing
+        solutions that are reliable and maintainable. My current senior capstone project,
+        sponsored by AdaCore, involves developing a video editing application with an emphasis
+        on software correctness and reliability.
+      </p>
+      <p>
+        Before pursuing a career in software engineering, I spent several years in operations
+        management, leading teams of up to 25 associates. That experience strengthened my
+        leadership, communication, problem-solving, and process improvement skills, which I
+        continue to apply to my engineering work.
       </p>
       <div class="links-row">
         <a class="button" href="https://www.linkedin.com/in/aaron-mcnulty-559265131/" target="_blank" rel="noopener">LinkedIn</a>
@@ -41,12 +55,71 @@
       <h2>Projects</h2>
 
       <article class="project">
-        <h3>Block Till You Drop</h3>
-        <p class="project-meta">C++ · SDL2 · Raspberry Pi · Debugging · Performance</p>
+        <h3>FrameWise — AdaCore-Sponsored Senior Capstone</h3>
+        <p class="project-meta">Ada/SPARK · Python · FFmpeg · GNATprove · GitHub Actions · Team Project</p>
         <p>
-          Developed a real-time application in C++ using SDL2 and deployed it on a Raspberry Pi 4. Implemented core gameplay
-          systems and focused on correctness, performance, and maintainability by debugging timing, input handling, and runtime
-          issues. Built a repeatable build/deploy workflow and documented steps to reproduce the environment and validate behavior.
+          FrameWise is a keyboard-driven video editing application being developed by a team
+          of Penn State software engineering students in collaboration with AdaCore. The
+          application focuses on frame-accurate video navigation, timeline editing, and full
+          undo/redo functionality, with an emphasis on software correctness and reliability.
+        </p>
+        <p><strong>My contributions:</strong></p>
+        <ul>
+          <li>
+            Developed and refined timeline editing logic to prevent invalid clip transfers,
+            overlapping clips, and track capacity violations.
+          </li>
+          <li>
+            Used GNATprove to formally verify timeline logic, successfully proving all
+            339 checks in a timeline verification run.
+          </li>
+          <li>
+            Executed Python regression tests and investigated build, runtime, and
+            dependency issues.
+          </li>
+          <li>
+            Contributed to continuous integration workflows using GitHub Actions,
+            including adjustments to automated verification configurations.
+          </li>
+          <li>
+            Contributed to software architecture, requirements engineering, and
+            technical documentation.
+          </li>
+        </ul>
+        <p>
+          <strong>Project Status:</strong> In development — anticipated completion in Spring 2027.
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Embedded Linux Control Simulation</h3>
+        <p class="project-meta">C · Raspberry Pi 4B · ARM · Linux · TCP/IP · Remote Debugging</p>
+        <p>
+          Developed an embedded software application on a Raspberry Pi to communicate
+          with a Linux-based simulation server over TCP/IP. The application monitored
+          simulated temperature readings and interpreted equipment status information.
+        </p>
+        <p>
+          Implemented task scheduling and status-bit decoding to monitor simulated
+          operating conditions. Built, deployed, tested, and debugged the application
+          using Linux development tools, Eclipse CDT, and remote debugging.
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>Block Till You Drop</h3>
+        <p class="project-meta">C++ · SDL2 · Raspberry Pi · Windows · Algorithms</p>
+        <p>
+          Developed a falling-block puzzle game in C++ using SDL2, originally deployed
+          on a Raspberry Pi 4 and later rewritten for Windows. Implemented core gameplay
+          mechanics including player movement, gravity, collision detection, and
+          row clearing.
+        </p>
+        <p>
+          Implemented a breadth-first search algorithm to identify connected block
+          clusters and simulate unsupported blocks falling. Investigated and resolved
+          gameplay, timing, input handling, and runtime issues while maintaining
+          compatibility across development environments.
         </p>
         <a class="project-link" href="https://github.com/Aaronmcnutlove/block-till-you-drop" target="_blank" rel="noopener">
           View on GitHub
@@ -55,11 +128,16 @@
 
       <article class="project">
         <h3>Mystic Mayhem</h3>
-        <p class="project-meta">C# · Godot · Team project · Debugging</p>
+        <p class="project-meta">C# · Godot · Git · Team Project · Game Development</p>
         <p>
-          Team-based 2D action game built in Godot using C#. Contributed to gameplay systems and debugging across collision,
-          enemy behavior, and level flow issues. Improved code organization and documentation so teammates could add features
-          safely and keep behavior consistent across machines.
+          Collaborated with a team of four software engineering students to develop
+          a 2D dungeon crawler using Godot and C#. Contributed to gameplay development,
+          debugging, and code organization throughout the project.
+        </p>
+        <p>
+          Designed and created all sprite artwork for the game while troubleshooting
+          gameplay mechanics, collision issues, and other software defects. Worked
+          with teammates to maintain stability as new features were introduced.
         </p>
         <a class="project-link" href="https://github.com/Aaronmcnutlove/mystic-mayhem" target="_blank" rel="noopener">
           View on GitHub
@@ -67,78 +145,179 @@
       </article>
 
       <article class="project">
-        <h3>Linux Systems Programming (Coursework)</h3>
-        <p class="project-meta">C · POSIX · Processes · Memory · File I/O</p>
+        <h3>Software Testing & Automation</h3>
+        <p class="project-meta">Java · JUnit · Selenium WebDriver · Regression Testing</p>
         <p>
-          Implemented and debugged C programs using POSIX system calls for process control, memory, and file operations.
-          Investigated crashes, race conditions, and deadlocks by reproducing failures, isolating root causes, and documenting fixes.
+          Developed test harnesses and automated software checks using Java, JUnit,
+          and Selenium WebDriver as part of software engineering coursework.
+          Created repeatable tests to evaluate application behavior and compare
+          actual results against expected outcomes.
         </p>
-        <!-- Add a repo link here if you have one. If not, remove this anchor. -->
-        <!-- <a class="project-link" href="https://github.com/YOUR_REPO_HERE" target="_blank" rel="noopener">View on GitHub</a> -->
+        <p>
+          Investigated test failures by analyzing inputs, outputs, and runtime
+          behavior. Focused on identifying defects, maintaining consistent test
+          results, and verifying software functionality following changes.
+        </p>
       </article>
 
       <article class="project">
-        <h3>Software Testing & Automation (Coursework)</h3>
-        <p class="project-meta">Java · JUnit · Selenium · Regression Testing</p>
+        <h3>Linux Systems Programming</h3>
+        <p class="project-meta">C · POSIX · Linux · Processes · Memory · Synchronization</p>
         <p>
-          Built small test harnesses and automation checks using Java, JUnit, and Selenium WebDriver. Focused on repeatable
-          regression testing, clear test intent, and debugging failures quickly by tracing inputs, expected outputs, and runtime behavior.
+          Implemented and debugged C programs using POSIX system calls for process
+          control, memory management, and file operations. Worked with concurrent
+          processes, shared memory, and semaphores to coordinate execution and
+          maintain consistent system behavior.
         </p>
-        <!-- Add a repo link here if you have one. If not, remove this anchor. -->
-        <!-- <a class="project-link" href="https://github.com/YOUR_REPO_HERE" target="_blank" rel="noopener">View on GitHub</a> -->
+        <p>
+          Investigated crashes, race conditions, and synchronization issues by
+          analyzing program behavior, reproducing failures, and identifying
+          underlying causes.
+        </p>
+      </article>
+
+      <article class="project">
+        <h3>FPGA Digital Logic Design</h3>
+        <p class="project-meta">VHDL · Xilinx Vivado · Basys 3 · Hardware Testing</p>
+        <p>
+          Designed, simulated, and tested digital logic circuits using VHDL and
+          Xilinx Vivado. Deployed designs to a physical Basys 3 FPGA development
+          board to verify hardware functionality and compare observed behavior
+          against expected results.
+        </p>
       </article>
     </section>
 
     <section id="skills" class="card">
-      <h2>Skills</h2>
+      <h2>Technical Skills</h2>
       <div class="skills-grid">
         <div>
-          <h3>Languages</h3>
+          <h3>Programming Languages</h3>
           <ul>
-            <li>C, C++</li>
-            <li>Java, Python</li>
+            <li>C and C++</li>
+            <li>Python</li>
+            <li>Java</li>
             <li>C#</li>
+            <li>Ada/SPARK</li>
+            <li>VHDL</li>
             <li>SQL (basics)</li>
           </ul>
         </div>
+
         <div>
-          <h3>Development</h3>
+          <h3>Software Development</h3>
           <ul>
+            <li>Object-oriented programming</li>
+            <li>Data structures and algorithms</li>
             <li>Debugging and refactoring</li>
-            <li>Code readability and documentation</li>
             <li>Git and GitHub workflows</li>
-            <li>Basic automation and scripting</li>
+            <li>Software architecture and design</li>
+            <li>Requirements engineering</li>
+            <li>Technical documentation</li>
           </ul>
         </div>
+
         <div>
-          <h3>Systems & Testing</h3>
+          <h3>Testing & Verification</h3>
           <ul>
-            <li>Linux (Debian), Windows</li>
-            <li>POSIX system calls (coursework)</li>
-            <li>Basic multithreading concepts</li>
-            <li>Software testing and regression checks</li>
+            <li>Software testing and debugging</li>
+            <li>Automated regression testing</li>
+            <li>JUnit and Selenium WebDriver</li>
+            <li>Python test scripts</li>
+            <li>Formal verification with GNATprove</li>
+            <li>Continuous integration with GitHub Actions</li>
+            <li>Root cause analysis</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Systems & Hardware</h3>
+          <ul>
+            <li>Linux (Debian) and Windows</li>
+            <li>Raspberry Pi and ARM-based systems</li>
+            <li>TCP/IP communication</li>
+            <li>POSIX system calls</li>
+            <li>Concurrency and synchronization</li>
+            <li>Remote debugging with GDB</li>
+            <li>FPGA development and simulation</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Tools & Frameworks</h3>
+          <ul>
+            <li>Visual Studio Code</li>
+            <li>Eclipse CDT</li>
+            <li>GCC and GDB</li>
+            <li>GNATprove and Alire</li>
+            <li>SDL2 and Godot</li>
+            <li>FFmpeg</li>
+            <li>Xilinx Vivado</li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Professional Skills</h3>
+          <ul>
+            <li>Team leadership</li>
+            <li>Cross-functional collaboration</li>
+            <li>Analytical problem-solving</li>
+            <li>Process improvement</li>
+            <li>Project planning and execution</li>
+            <li>Employee training and development</li>
+            <li>Independent troubleshooting</li>
           </ul>
         </div>
       </div>
     </section>
 
+    <section id="education" class="card">
+      <h2>Education</h2>
+
+      <article class="project">
+        <h3>Pennsylvania State University</h3>
+        <p class="project-meta">Bachelor of Science in Software Engineering</p>
+        <p>Expected Graduation: May 2027 | GPA: 3.68</p>
+      </article>
+
+      <article class="project">
+        <h3>Lord Fairfax Community College</h3>
+        <p class="project-meta">Associate of Science in Computer Science</p>
+        <p>GPA: 3.58</p>
+      </article>
+    </section>
+
     <section id="contact" class="card">
       <h2>Contact</h2>
       <p>
-        The best way to reach me is by email or through LinkedIn. I’m especially interested in software development roles
-        involving debugging, refactoring, and maintaining long-lived engineering applications.
+        I am interested in opportunities involving software engineering, embedded
+        systems, software testing and verification, and the development of reliable
+        software that supports real-world applications.
+      </p>
+      <p>
+        Please feel free to contact me by email or through LinkedIn to discuss
+        opportunities, technical projects, or my engineering experience.
       </p>
       <ul class="contact-list">
-        <li><strong>Email:</strong> <a href="mailto:aaronmcnulty91@gmail.com">aaronmcnulty91@gmail.com</a></li>
-        <li><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/aaron-mcnulty-559265131/" target="_blank" rel="noopener">linkedin.com/in/aaron-mcnulty-559265131</a></li>
-        <li><strong>GitHub:</strong> <a href="https://github.com/Aaronmcnutlove" target="_blank" rel="noopener">github.com/Aaronmcnutlove</a></li>
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:aaronmcnulty91@gmail.com">aaronmcnulty91@gmail.com</a>
+        </li>
+        <li>
+          <strong>LinkedIn:</strong>
+          <a href="https://www.linkedin.com/in/aaron-mcnulty-559265131/" target="_blank" rel="noopener">linkedin.com/in/aaron-mcnulty-559265131</a>
+        </li>
+        <li>
+          <strong>GitHub:</strong>
+          <a href="https://github.com/Aaronmcnutlove" target="_blank" rel="noopener">github.com/Aaronmcnutlove</a>
+        </li>
       </ul>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>© 2025 Aaron McNulty</p>
+      <p>&copy; 2026 Aaron McNulty</p>
     </div>
   </footer>
 </body>
